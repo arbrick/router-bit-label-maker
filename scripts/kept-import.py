@@ -27,6 +27,7 @@ TYPEMAP = {
     "Flush trim": ("FT", "dia"), "Other": ("OTH", "dia"), "Rabbeting": ("RAB", "dia"),
     "Ogee": ("OG", "rad"), "Roundover": ("RO", "rad"), "Slot cutter": ("SLT", "dia"),
     "Straight": ("STR", "dia"), "Spiral upcut": ("SPU", "dia"),
+    "Edge Profile": ("EDG", "dia"), "Joinery": ("JNT", "dia"),
 }
 
 def inch(v):
