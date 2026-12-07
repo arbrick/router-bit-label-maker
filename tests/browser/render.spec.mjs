@@ -40,6 +40,7 @@ test.describe("bit type catalog", () => {
   test("ids are unique and every kind is known", async ({ app }) => {
     const t = await app.evaluate(() => TYPES.map(({ id, kind, name }) => ({ id, kind, name })));
     expect(t.length).toBeGreaterThanOrEqual(34);
+    expect(t.map((x) => x.id)).toEqual(expect.arrayContaining(["EDG", "JNT"]));
     expect(new Set(t.map((x) => x.id)).size).toBe(t.length);
     for (const x of t) { expect(["dia", "rad", "ang"]).toContain(x.kind); expect(x.name).toBeTruthy(); }
   });

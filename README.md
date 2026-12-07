@@ -24,7 +24,7 @@ The label is 64 dots tall (9 mm, the full print area on 12 mm tape at 180 dpi). 
 | Zone | Content |
 |---|---|
 | **A · Shank** | Black bar with the shank size in white. The bar's width also encodes it: narrow ¼″, medium metric, wide ½″. A fraction means inches; a whole number means mm. |
-| **B · Profile** | Pictogram of the cutter's side profile. A hollow box means a bearing. Spiral flutes show their direction and chip-flow arrows. There are 34 types, including downcut and compression variants of the trim/pattern bits. |
+| **B · Profile** | Pictogram of the cutter's side profile. A hollow box means a bearing. Spiral flutes show their direction and chip-flow arrows. There are 37 types, including downcut and compression variants of the trim/pattern bits. |
 | **C · Key size** | The number that tells bits of the same type apart: **Ø** diameter, **R** radius (roundover, cove, beading) or **∠** angle (chamfer, V-groove). Fractions are stacked. |
 | **D · Secondary** | Cut length, plus cutter Ø when the key size is a radius or angle. |
 | **E · Brand/model** | Small caps, with slashed zeros so 0 and O stay distinct. Falls back to the model number alone if both won't fit. |

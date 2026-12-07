@@ -259,6 +259,8 @@ const TYPES=[
  {id:"SRF",name:"Surfacing / spoilboard",kind:"dia",note:"Very wide, short, inserts"},
  {id:"RP",name:"Raised panel",kind:"dia",note:"Huge Ø, shallow slope"},
  {id:"RS",name:"Rail & stile",kind:"dia",note:"Stacked tongue/groove"},
+ {id:"EDG",name:"Edge profile",kind:"dia",note:"Generic decorative edge, bearing"},
+ {id:"JNT",name:"Joinery",kind:"dia",note:"Generic joint cutter (tongue, finger, miter…)"},
  {id:"OTH",name:"Other",kind:"dia",note:"Anything else"}
 ];
 const TYPE=Object.fromEntries(TYPES.map(t=>[t.id,t]));
@@ -323,6 +325,8 @@ function drawProfile(c,id,ox){
   case"SRF":rect(c,cx-7,T,14,12);rect(c,cx-25,T+12,50,12);white(c);rect(c,cx-23,T+19,6,3);rect(c,cx+17,T+19,6,3);black(c);break;
   case"RP":rect(c,cx-5,T,10,5);poly(c,[[cx-26,T+5],[cx+26,T+5],[cx+26,T+10],[cx+8,T+20],[cx-8,T+20],[cx-26,T+10]]);bearing(c,cx,T+22,14,9);break;
   case"RS":rect(c,cx-5,T,10,4);rect(c,cx-22,T+4,44,30);white(c);rect(c,cx-22,T+13,9,6);rect(c,cx+13,T+13,9,6);rect(c,cx-22,T+4,3,4);rect(c,cx+19,T+4,3,4);black(c);break;
+  case"EDG":poly(c,[[cx-24,T],[cx+24,T],[cx+24,T+7],[cx+18,T+7],[cx+18,T+14],[cx+12,T+14],[cx+12,T+21],[cx+6,T+21],[cx+6,T+27],[cx-6,T+27],[cx-6,T+21],[cx-12,T+21],[cx-12,T+14],[cx-18,T+14],[cx-18,T+7],[cx-24,T+7]]);bearing(c,cx,T+29,14,9);break;
+  case"JNT":rect(c,cx-5,T,10,4);rect(c,cx-22,T+4,44,14);rect(c,cx-9,T+18,18,17);white(c);rect(c,cx-14,T+9,4,4);rect(c,cx+10,T+9,4,4);black(c);break;
   default:{c.font='800 30px "RC"';c.textAlign="center";c.textBaseline="alphabetic";c.fillText("?",cx,T+34);c.textAlign="left"}
   }
 }
