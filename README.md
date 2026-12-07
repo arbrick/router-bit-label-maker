@@ -43,6 +43,10 @@ The label is 64 dots tall (9 mm, the full print area on 12 mm tape at 180 dpi). 
 
 The list and settings are saved in the browser (`localStorage`), so each origin (localhost, your server) keeps its own copy. Use **Copy list as JSON** → **Import** to move a list between them.
 
+### Importing from a Kept CSV
+
+`python3 scripts/kept-import.py [CSV]` converts a Kept export into a list for the **Import** box, with each QR set to its Kept link. It only emits bits it hasn't imported before and remembers them in `data/kept-imported.json` (git-ignored, because it is your inventory). `--codes A,B` or `--all` re-emit bits for reprinting; `--dry-run` records nothing. See the header of the script for details.
+
 ### Getting the length right
 
 Set **Label length on tape** (default 34 mm), print one label, measure it, and enter the measurement under **Calibrate length**. After that, the design re-fits so labels match your target. The default assumes the printer adds no feed of its own at each end (with the feed margin at none, one measured PT-P710BT label came out 31.08 mm from a 31.3 mm design); calibrate if yours differs.
